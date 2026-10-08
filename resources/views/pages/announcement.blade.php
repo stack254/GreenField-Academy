@@ -1,0 +1,1 @@
+<x-layout :school="$school" :title="$announcement->title"><x-page-heading :eyebrow="$announcement->published_at->format('d F Y')" :title="$announcement->title"/><article class="section container"><div class="prose-text max-w-3xl">{{ $announcement->body }}</div><a class="text-link mt-8 inline-block" href="{{ route('news') }}">Back to school notices</a></article></x-layout>

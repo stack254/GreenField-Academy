@@ -1,0 +1,2 @@
+@props(['name','label','type'=>'text','value'=>'','required'=>false])
+<div class="field"><label for="{{ $name }}">{{ $label }} @if($required)<span aria-hidden="true">*</span>@endif</label><input id="{{ $name }}" name="{{ $name }}" type="{{ $type }}" value="{{ $type === 'password' ? '' : old($name,$value) }}" @required($required) @if($errors->has($name)) aria-invalid="true" aria-describedby="{{ $name }}-error" @endif {{ $attributes }}>@error($name)<p class="field-error" id="{{ $name }}-error">{{ $message }}</p>@enderror</div>
